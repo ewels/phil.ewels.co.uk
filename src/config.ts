@@ -14,7 +14,7 @@ export const SITE_BLURB = "a software developer and bioinformatician in Stockhol
 export const PROFILE_LINKS = [
   { label: "GitHub", href: "https://github.com/ewels/", icon: "mdi:github" },
   { label: "Bluesky", href: "https://bsky.app/profile/ewels.bsky.social", icon: "simple-icons:bluesky" },
-  { label: "LinkedIn", href: "http://uk.linkedin.com/in/philewels", icon: "mdi:linkedin" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/philewels/", icon: "mdi:linkedin" },
   { label: "X (Twitter)", href: "http://twitter.com/tallphil", icon: "bi:twitter-x" },
   { label: "Mastodon", href: "https://genomic.social/@ewels", icon: "mdi:mastodon" },
   { label: "ORCiD", href: "http://orcid.org/0000-0003-4101-2502", icon: "simple-icons:orcid" },
