@@ -71,7 +71,11 @@ const { Content } = await render(entry);
       ))}
     {entry.data.youtubeIDs &&
       entry.data.youtubeIDs.map((youtubeID) => (
-        <Button href={"https://youtube.com/video/" + youtubeID} icon="mdi:youtube" classes="mr-3">
+        <Button
+          href={"https://www.youtube.com/watch?v=" + youtubeID.replace("?t=", "&t=")}
+          icon="mdi:youtube"
+          classes="mr-3"
+        >
           Watch on YouTube
         </Button>
       ))}
@@ -89,7 +93,7 @@ const { Content } = await render(entry);
     {entry.data.youtubeIDs &&
       entry.data.youtubeIDs.map((youtubeID) => <iframe
         class="aspect-video w-full border border-zinc-700"
-        src={"https://www.youtube.com/embed/" + youtubeID}
+        src={"https://www.youtube.com/embed/" + youtubeID.replace("?t=", "?start=")}
         loading="lazy"
         allowfullscreen
       ></iframe>)}

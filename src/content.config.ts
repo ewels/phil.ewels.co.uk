@@ -46,7 +46,8 @@ const talksCollection = defineCollection({
     keynote: z.boolean().optional(),
     eventURLs: z.array(z.string().url()).optional(),
     pdfURLs: z.array(z.string()).optional(),
-    youtubeIDs: z.array(z.string().length(11)).optional(),
+    // Video ID, optionally with a start time in seconds, e.g. `SQz_Fy4BCCs?t=18506`
+    youtubeIDs: z.array(z.string().regex(/^[\w-]{11}(\?t=\d+)?$/)).optional(),
     heroImage: z.string().optional(),
     logoImage: z.string().optional(),
     logoImageDark: z.string().optional(),
